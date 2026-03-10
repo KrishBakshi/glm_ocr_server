@@ -1,0 +1,12 @@
+services:
+  glm-ocr:
+    build: ./docker/glm_ocr_service
+    ports:
+      - "8100:8100"
+    volumes:
+      # Reuse already-downloaded model weights from the host HF cache
+      - ~/.cache/huggingface:/root/.cache/huggingface
+    environment:
+      - HF_HOME=/root/.cache/huggingface
+      - GLM_MODEL_PATH=zai-org/GLM-OCR
+    restart: unless-stopped

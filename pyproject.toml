@@ -1,0 +1,20 @@
+[project]
+name = "glm-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.13.0",
+    "fastapi>=0.135.1",
+    "opencv-python-headless>=4.13.0.92",
+    "pillow>=12.1.1",
+    "pydantic>=2.12.5",
+    "torch>=2.10.0",
+    "torchvision>=0.25.0",
+    "transformers",
+    "uvicorn>=0.41.0",
+]
+
+[tool.uv.sources]
+transformers = { git = "https://github.com/huggingface/transformers.git" }

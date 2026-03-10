@@ -1,0 +1,9 @@
+transformers @ git+https://github.com/huggingface/transformers.git
+opencv-python-headless
+pillow
+fastapi
+uvicorn
+pydantic
+torch
+torchvision
+accelerate
